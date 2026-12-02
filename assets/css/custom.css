@@ -50,7 +50,7 @@ body.is-preload #banner .filial-banner-card {
   font-weight: 300;
 }
 
-/* 2. Botão WhatsApp com prioridade sobre .button do main.css */
+/* 2. Botão WhatsApp com prioridade*/
 #banner .button.whatsapp-pg {
   background-color: #25d366 !important;
   color: #1b222c !important;
