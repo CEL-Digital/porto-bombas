@@ -1,0 +1,94 @@
+/* 1. Animação de entrada igual à do banner */
+#banner .filial-banner-card {
+  opacity: 1;
+  transform: translateX(0);
+  filter: blur(0);
+  transition: opacity 0.5s ease 0.9s, transform 0.5s ease 0.9s, filter 0.25s ease 0.9s;
+  margin-top: 2em;
+  padding: 1.35em 1.5em;
+  background: rgba(53, 56, 73, 0.85) !important;
+  border: 2px solid rgba(37, 211, 102, 0.55) !important;
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+body.is-preload #banner .filial-banner-card {
+  opacity: 0;
+  transform: translateX(0.5em);
+  filter: blur(2px);
+}
+
+.filial-banner-info {
+  flex: 1 1 320px;
+}
+
+#banner .filial-badge {
+  display: inline-block;
+  font-family: Raleway, Helvetica, sans-serif;
+  font-size: 0.65em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: #25d366 !important;
+  color: #1b222c !important;
+  padding: 0.3em 0.8em;
+  border-radius: 4px;
+  margin-bottom: 0.6em;
+}
+
+#banner .filial-banner-card p {
+  margin: 0;
+  font-size: 0.9em;
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0.03em;
+  font-family: "Source Sans Pro", Helvetica, sans-serif;
+  font-weight: 300;
+}
+
+/* 2. Botão WhatsApp com prioridade sobre .button do main.css */
+#banner .button.whatsapp-pg {
+  background-color: #25d366 !important;
+  color: #1b222c !important;
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+  animation: pulso-suave 2.4s infinite;
+  height: 3.3em;
+  line-height: 3.3em;
+  padding: 0 1.6em;
+}
+
+#banner .button.whatsapp-pg:hover {
+  background-color: #2be070 !important;
+  color: #1b222c !important;
+}
+
+#banner .button.whatsapp-pg:before {
+  color: #1b222c !important;
+  font-size: 1.15em;
+}
+
+@keyframes pulso-suave {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@media screen and (max-width: 736px) {
+  #banner .filial-banner-card {
+    text-align: center;
+    justify-content: center;
+  }
+  #banner .button.whatsapp-pg {
+    width: 100%;
+  }
+}
